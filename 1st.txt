@@ -1,1 +1,3 @@
 this is 1st file
+
+after commit checking the file
